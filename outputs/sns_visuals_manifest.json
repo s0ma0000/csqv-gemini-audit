@@ -1,13 +1,13 @@
 {
   "gate": "SNS_MINIMAL_VISUALS_GENERATED",
-  "timestamp_utc": "2026-12-08T14:22:03.092352+00:00",
+  "timestamp_utc": "2026-12-08T16:30:20.168722+00:00",
   "font_used": "Hiragino Kaku Gothic ProN",
   "third_party_or_submitted_coordinates_plotted": false,
   "sns_01": {
     "gif_path": "outputs/figures/sns_01_problem_and_demo.gif",
-    "gif_sha256": "40e8eab0507026fb6e179ea00f3c6f20a52b2639570c9618068d1300dc58cbad",
+    "gif_sha256": "77b39100e1f72e808def28f36caf6cecd246d2c0f28e0c6908c30e04f7fc7382",
     "png_path": "outputs/figures/sns_01_problem_3step.png",
-    "png_sha256": "12505cb257bee4704298297938f8a7874987955652304949aeacbb9c980b7ea5",
+    "png_sha256": "6a98352cbf0a5e663e8801cb33d13d8e69fdc30ad5abaae4046ca4a0c8e6107a",
     "toy_sum_start": 2.0,
     "toy_sum_insert": 2.051776695296637,
     "toy_sum_final": 2.099309817536658
@@ -21,7 +21,7 @@
     "sha256": "c4bf33bc23275aae95a0a934b121f7df551ecc66c104280db7bb484001b3e366"
   },
   "sns_04": {
-    "path": "outputs/figures/sns_04_errors_7.png",
-    "sha256": "cda901ea351492de57e927860d9ed23671b50e1dc871443a20d9283750696079"
+    "path": "outputs/figures/sns_04_errors_8.png",
+    "sha256": "e57cb205b4d908a908e36633f375292695b8dcefebb9e6931a1b100ad4f263f6"
   }
 }

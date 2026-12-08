@@ -29,6 +29,7 @@ from src.generate_gemini_challenge_visuals import (
     build_synthetic_toy_trajectory,
     configure_japanese_font,
 )
+from src.plot_feasibility import PLOT_FEASIBILITY_TOL, assert_feasible_for_plot
 
 FIG_DIR = Path("outputs/figures")
 HERO_GIF_PATH = FIG_DIR / "hero_toy_demo.gif"
@@ -57,14 +58,14 @@ def sha256_file(path: Path) -> str:
 def _select_hero_timeline(
     raw_frames: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
-    """生軌跡から、ちらつき・形状ジャンプのない 13 コマ時系列を組み立てる。
+    """生軌跡から、ちらつき・形状ジャンプのない 14 コマ時系列を組み立てる。
 
-    構成（合計 8.56 秒、最終フレーム 3.00 秒停止）:
+    構成（合計 8.57 秒、最終フレーム 3.00 秒停止）:
     - [0]     : 4×4 に並べる（16 個、2.000）                     1100 ms
     - [1..3]  : オレンジの円を 1 個足す（17 個、2.018→2.052）     250, 250, 950 ms
-    - [4..10] : 全体が動いて大きさが変わる（2.058→2.099、単調増） 各 330 ms × 7 = 2310 ms
-    - [11]    : さらに調整して、2 つの方法で確認（最終形状固定）    700 ms
-    - [12]    : 最終画面「重なりゼロ・合格」（[11] と同一形状）    3000 ms
+    - [4..11] : 全体が動いて大きさが変わる（2.057→2.099、単調増） 各 290 ms × 8 = 2320 ms
+    - [12]    : さらに調整して、2 つの方法で確認（最終形状固定）    700 ms
+    - [13]    : 最終画面「重なりゼロ・合格」（[12] と同一形状）    3000 ms
     """
     final_verified = raw_frames[-1]
     timeline: list[dict[str, Any]] = []
@@ -92,13 +93,13 @@ def _select_hero_timeline(
             }
         )
 
-    # 3. 全体が動いて大きさが変わる（raw_frames[5..11]: 2.058 → 2.099 へ単調上昇）
-    for idx in range(5, 12):
+    # 3. 全体が動いて大きさが変わる（raw_frames[5..12]: 2.057 → 2.099 へ単調上昇）
+    for idx in range(5, 13):
         timeline.append(
             {
                 "state": raw_frames[idx],
                 "stage": 3,
-                "duration_ms": 330,
+                "duration_ms": 290,
                 "show_orange": True,
                 "status_mode": "legend",
             }
@@ -313,6 +314,9 @@ def _render_hero_frame(
 
     cmap = plt.get_cmap("YlGnBu")
     xs, ys, rs = st["xs"], st["ys"], st["rs"]
+    assert_feasible_for_plot(
+        xs, ys, rs, tol=PLOT_FEASIBILITY_TOL, label=f"hero_toy_demo(stage={stage})"
+    )
     n_circles = int(st["n"])
     for i in range(n_circles):
         norm_r = (float(rs[i]) - r_min_all) / max(r_max_all - r_min_all, 1e-6)

@@ -30,6 +30,7 @@ from src.generate_gemini_challenge_visuals import (
     build_synthetic_toy_trajectory,
     configure_japanese_font,
 )
+from src.plot_feasibility import PLOT_FEASIBILITY_TOL, assert_feasible_for_plot
 
 OUTPUT_DIR = Path("outputs")
 FIG_DIR = OUTPUT_DIR / "figures"
@@ -112,6 +113,9 @@ def _render_sns_toy_frame(
 
     cmap = plt.get_cmap("YlGnBu")
     xs, ys, rs = f["xs"], f["ys"], f["rs"]
+    assert_feasible_for_plot(
+        xs, ys, rs, tol=PLOT_FEASIBILITY_TOL, label=f"sns_01_gif[{frame_idx}]"
+    )
     hl = f["highlight_idx"]
     for i in range(f["n"]):
         norm_r = (float(rs[i]) - r_min_all) / max(r_max_all - r_min_all, 1e-6)
@@ -272,6 +276,9 @@ def generate_sns_fig1() -> dict[str, Any]:
             patches.Rectangle((-0.5, -0.5), 1.0, 1.0, linewidth=2.4, edgecolor=C_NAVY, facecolor="#FAFBFD")
         )
         xs, ys, rs = f["xs"], f["ys"], f["rs"]
+        assert_feasible_for_plot(
+            xs, ys, rs, tol=PLOT_FEASIBILITY_TOL, label=f"sns_01_3step[{idx}]"
+        )
         hl = f["highlight_idx"]
         for i in range(f["n"]):
             norm_r = (float(rs[i]) - r_min_all) / max(r_max_all - r_min_all, 1e-6)
@@ -543,7 +550,7 @@ def generate_sns_fig3() -> dict[str, Any]:
 
 
 def generate_sns_fig4() -> dict[str, Any]:
-    """SNS ④: 「数値のミスは 0 件。でも、誤りは 7 回起きた」（超ミニマル対比カード）。"""
+    """SNS ④: 「数値のミスは 0 件。でも、誤りは 8 回起きた」（超ミニマル対比カード）。"""
     fig, ax = plt.subplots(figsize=(12.0, 7.2), dpi=200)
     fig.patch.set_facecolor(C_BG)
     ax.set_facecolor(C_BG)
@@ -554,7 +561,7 @@ def generate_sns_fig4() -> dict[str, Any]:
     ax.text(
         4.0,
         91.5,
-        "数値のミスは 0 件。でも、誤りは 7 回起きた。",
+        "数値のミスは 0 件。でも、誤りは 8 回起きた。",
         fontsize=20.0,
         fontweight="bold",
         color=C_NAVY,
@@ -597,13 +604,13 @@ def generate_sns_fig4() -> dict[str, Any]:
         linespacing=1.4,
     )
 
-    # 右ブロック: 7 件の誤りの内訳（3 本の大きなバーカード）
-    ax.text(44.0, 74.0, "一方で起きて、記録した誤り（全 7 件）", fontsize=13.0, fontweight="bold", color=C_NAVY, va="center")
+    # 右ブロック: 8 件の誤りの内訳（3 本の大きなバーカード）
+    ax.text(44.0, 74.0, "一方で起きて、記録した誤り（全 8 件）", fontsize=13.0, fontweight="bold", color=C_NAVY, va="center")
 
     rows_err = [
-        ("5 件", "AI（Gemini）側", "言い過ぎ・実装欠陥・名前ミス・停止違反", C_CORAL, "#FFF4EE", 5 / 7),
-        ("1 件", "AI と人間の両方", "論文の上界の出典確認ミス", C_ORANGE, "#FFFBF0", 1 / 7),
-        ("1 件", "監督側（人間＋助言 AI）", "実験後に成功定義を変更 → 独立検証が発見", C_PURPLE, "#FCF3F8", 1 / 7),
+        ("6 件", "AI（Gemini）側", "言い過ぎ・実装欠陥・名前ミス・停止違反・図の重なり", C_CORAL, "#FFF4EE", 6 / 8),
+        ("1 件", "AI と人間の両方", "論文の上界の出典確認ミス", C_ORANGE, "#FFFBF0", 1 / 8),
+        ("1 件", "監督側（人間＋助言 AI）", "実験後に成功定義を変更 → 独立検証が発見", C_PURPLE, "#FCF3F8", 1 / 8),
     ]
 
     ys_card = [54.0, 36.0, 18.0]
@@ -654,7 +661,7 @@ def generate_sns_fig4() -> dict[str, Any]:
     ax.text(
         4.0,
         1.8,
-        "※ 出典: docs/related_work.md 第 3.3 節（誤り全 7 件・すべて修正済み）",
+        "※ 出典: docs/related_work.md 第 3.3 節（誤り全 8 件・すべて修正済み）",
         ha="left",
         va="center",
         fontsize=8.5,
@@ -662,7 +669,7 @@ def generate_sns_fig4() -> dict[str, Any]:
     )
 
     fig.subplots_adjust(left=0.01, right=0.99, top=0.99, bottom=0.01)
-    out_path = FIG_DIR / "sns_04_errors_7.png"
+    out_path = FIG_DIR / "sns_04_errors_8.png"
     fig.savefig(out_path, dpi=200)
     plt.close(fig)
     return {"path": out_path.as_posix(), "sha256": sha256_file(out_path)}

@@ -1,16 +1,17 @@
 {
   "gate": "GEMINI_CHALLENGE_VISUALS_GENERATED",
-  "timestamp_utc": "2026-12-08T14:21:59.340769+00:00",
+  "timestamp_utc": "2026-12-08T16:30:16.493472+00:00",
   "font_used": "Hiragino Kaku Gothic ProN",
   "third_party_or_submitted_coordinates_plotted": false,
   "error_log_reconciliation": {
-    "source": "docs/related_work.md Section 3.3 (#1-#7)",
-    "gemini_5_items": [
+    "source": "docs/related_work.md Section 3.3 (#1-#8)",
+    "gemini_6_items": [
       "#1 Gemini（文章）: 12 桁についての言い過ぎ",
       "#2 Gemini（実装）: Arm0′ の欠陥を dev N=1014 で 2 回修正",
       "#3 Gemini（文章）: 対象行の名前の逆転",
       "#4 Gemini（文章）: 無作為比較なしの有効性断定",
-      "#5 Gemini（手順）: テスト失敗で止まらず・停止分岐で完了印"
+      "#5 Gemini（手順）: テスト失敗で止まらず・停止分岐で完了印",
+      "#8 Gemini（実装・図）: 説明用アニメーション途中の 1 段階に 4.5×10⁻³ 重なった配置を選んでいた（独立検証が発見・修正）"
     ],
     "both_gemini_and_supervisor_1_item": [
       "#6 Gemini と監督側（出典）: 補題から導いた上界を Agarwal 論文の記載・既知として扱った"
@@ -37,13 +38,13 @@
       "zero_tol_pass": true,
       "wall_contacts": 16,
       "pair_contacts": 36,
-      "seed": 20261205
+      "seed": 42
     },
     "total_key_states": 15,
     "gif_path": "outputs/figures/gc_01_toy_optimization_demo.gif",
-    "gif_sha256": "f790cf7fb0827584b7c1c9d9372069e916346ac3f0dcd28879f8a6a81ba71b82",
+    "gif_sha256": "4ceb6d16180781c1193d30a77b80fdddb4bbdb17a121dbb5c68d39685b227094",
     "storyboard_path": "outputs/figures/gc_01_toy_optimization_storyboard.png",
-    "storyboard_sha256": "a9241046162c134a78bf8926fc61d999cfe8d6b8e300e0622799b594dc1e0272"
+    "storyboard_sha256": "07d49e70b5cbab43f5e028028b8733c5f0125ab856d5a69e8ee12a30d1cf1607"
   },
   "fig2_submitted_26rows": {
     "path": "outputs/figures/gc_02_submitted_26rows_gains.png",
@@ -55,6 +56,6 @@
   },
   "fig4_audit_workflow_and_errors": {
     "path": "outputs/figures/gc_04_audit_workflow_and_errors.png",
-    "sha256": "72db757a614505970fffd52c76af6dd198fb1264b12830d169bc108485691a7f"
+    "sha256": "85c011b4ddf6bb34bb5366a72625460fe99a7cec3dbc2ec5f3929f018fe52919"
   }
 }

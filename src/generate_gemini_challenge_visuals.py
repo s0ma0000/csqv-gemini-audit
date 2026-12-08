@@ -37,6 +37,11 @@ from src.arm1_variants import (
     relax_sparse_alm_schedule,
 )
 from src.exploratory_eval_ablation import verify_frozen_code_hashes
+from src.plot_feasibility import (
+    PLOT_FEASIBILITY_TOL,
+    assert_feasible_for_plot,
+    compute_wall_and_pair_violations,
+)
 from src.verifier_fractions import verify_circles_fractions
 from src.verifier_mpmath import verify_circles_mpmath
 
@@ -135,6 +140,7 @@ def build_synthetic_toy_trajectory() -> tuple[list[dict[str, Any]], dict[str, An
         verified_meta: dict[str, Any] | None = None,
         contact_tol: float = 1e-4,
     ) -> None:
+        assert_feasible_for_plot(xs, ys, rs, tol=PLOT_FEASIBILITY_TOL, label=badge)
         max_v, edges, c_cnt = _compute_overlap_and_contacts(xs, ys, rs, contact_tol=contact_tol)
         frames.append(
             {
@@ -198,6 +204,9 @@ def build_synthetic_toy_trajectory() -> tuple[list[dict[str, Any]], dict[str, An
             schedule=((30.0, 6), (250.0, 10)),
             run_final_lp=True,
         )
+        alm_w, alm_p = compute_wall_and_pair_violations(alm_x, alm_y, alm_r)
+        if alm_w > PLOT_FEASIBILITY_TOL or alm_p > PLOT_FEASIBILITY_TOL:
+            continue
 
         traj_steps: list[tuple[np.ndarray, np.ndarray, np.ndarray]] = [
             (alm_x.copy(), alm_y.copy(), alm_r.copy())
@@ -206,7 +215,12 @@ def build_synthetic_toy_trajectory() -> tuple[list[dict[str, Any]], dict[str, An
         box_schedule = [0.008] * 14 + [0.005] * 8 + [0.002] * 6 + [0.0005] * 4 + [0.0001] * 3
         for box in box_schedule:
             nx, ny, nr = ccp_slp_finish(cx, cy, cr, max_iters=1, init_box=box)
-            if float(np.sum(nr)) >= float(np.sum(cr)) - 1e-12:
+            step_w, step_p = compute_wall_and_pair_violations(nx, ny, nr)
+            if (
+                float(np.sum(nr)) >= float(np.sum(cr)) - 1e-12
+                and step_w <= PLOT_FEASIBILITY_TOL
+                and step_p <= PLOT_FEASIBILITY_TOL
+            ):
                 cx, cy, cr = nx, ny, nr
             traj_steps.append((cx.copy(), cy.copy(), cr.copy()))
 
@@ -404,6 +418,9 @@ def _render_toy_frame_to_pil(
 
     cmap = plt.get_cmap("YlGnBu")
     xs, ys, rs = f["xs"], f["ys"], f["rs"]
+    assert_feasible_for_plot(
+        xs, ys, rs, tol=PLOT_FEASIBILITY_TOL, label=f"gc_01_gif[{frame_idx}]"
+    )
     hl = f["highlight_idx"]
     for i in range(f["n"]):
         norm_r = (float(rs[i]) - r_min_all) / max(r_max_all - r_min_all, 1e-6)
@@ -644,6 +661,9 @@ def generate_fig1_toy_gif_and_storyboard() -> dict[str, Any]:
     cmap = plt.get_cmap("YlGnBu")
     for ax, idx, ptitle in zip(axes, pick4, panel_titles, strict=True):
         f = frames[idx]
+        assert_feasible_for_plot(
+            f["xs"], f["ys"], f["rs"], tol=PLOT_FEASIBILITY_TOL, label=f"gc_01_storyboard[{idx}]"
+        )
         ax.set_xlim(-0.53, 0.53)
         ax.set_ylim(-0.53, 0.53)
         ax.set_aspect("equal")
@@ -1157,7 +1177,7 @@ def generate_fig4_audit_workflow_and_errors() -> dict[str, Any]:
     ax.text(
         50.0,
         96.5,
-        "「AI の結果をどう疑ったか」：事前登録・独立検証の流れと、見つかった誤り全 7 件の分類",
+        "「AI の結果をどう疑ったか」：事前登録・独立検証の流れと、見つかった誤り全 8 件の分類",
         ha="center",
         va="center",
         fontsize=14.4,
@@ -1274,11 +1294,11 @@ def generate_fig4_audit_workflow_and_errors() -> dict[str, Any]:
                 zorder=5,
             )
 
-    # 下段: 数値の正しさ（左）＋ 誤り全 7 件（中央: Gemini 側 5 件、右上下: 両方 1 件＋監督側 1 件）
+    # 下段: 数値の正しさ（左）＋ 誤り全 8 件（中央: Gemini 側 6 件、右上下: 両方 1 件＋監督側 1 件）
     ax.text(
         2.5,
         55.0,
-        "B. 検証器が守れた領域と、docs/related_work.md（第 3.3 節）に記録した誤り全 7 件（Gemini 5 件・両方 1 件・監督側 1 件）",
+        "B. 検証器が守れた領域と、docs/related_work.md（第 3.3 節）に記録した誤り全 8 件（Gemini 6 件・両方 1 件・監督側 1 件）",
         ha="left",
         va="center",
         fontsize=10.6,
@@ -1372,28 +1392,31 @@ def generate_fig4_audit_workflow_and_errors() -> dict[str, Any]:
         ),
     )
 
-    # 中央カード: Gemini 側 5 件 (#1〜#5)
+    # 中央カード: Gemini 側 6 件 (#1〜#5, #8)
     _draw_card(
         34.9,
         c_y,
         c_w,
         c_h,
-        "Gemini 側の誤り（5 件: #1〜#5）",
+        "Gemini 側の誤り（6 件: #1〜#5, #8）",
         C_VERMILION,
         "#FFF6F2",
         (
             "#1 [文章] 12 桁についての言い過ぎ:\n"
-            "   「一般的崩壊の証明」→「3/3 不合格」へ撤回済み\n\n"
+            "   「一般的崩壊の証明」→「3/3 不合格」へ撤回済み\n"
             "#2 [実装] 基準法 Arm0′ の欠陥を 2 回修正:\n"
-            "   開発用データ N=1014 の診断で欠陥を発見・修正\n\n"
+            "   開発用データ N=1014 の診断で欠陥を発見・修正\n"
             "#3 [文章] 対象行の名前の逆転（5 箇所）:\n"
-            "   「非単調性違反行」→「単調性成立行」へ訂正\n\n"
+            "   「非単調性違反行」→「単調性成立行」へ訂正\n"
             "#4 [文章] 無作為比較なしの有効性断定:\n"
             "   「狙い撃ちが極めて有効」を撤回 → 第 2 ラウンド\n"
-            "   対照実験で外れた（0/45 対 2/45, p=0.494）\n\n"
+            "   対照実験で外れた（0/45 対 2/45, p=0.494）\n"
             "#5 [手順] 停止規則の違反:\n"
-            "   テスト失敗で止まらず（5 回）／停止分岐で「完了」印"
+            "   テスト失敗で止まらず（5 回）／停止分岐で「完了」印\n"
+            "#8 [実装・図] 説明アニメ途中配置の重なり:\n"
+            "   4.5×10⁻³ 重なった配置を描画 → 独立検証が発見・修正"
         ),
+        body_fs=7.35,
     )
 
     # 右上カード: Gemini と監督側の両方 1 件 (#6)
@@ -1444,7 +1467,7 @@ def generate_fig4_audit_workflow_and_errors() -> dict[str, Any]:
     ax.text(
         50.0,
         1.4,
-        "※ 出典: docs/preregistration.md, docs/related_work.md 第 3.3 節（誤り全 7 件）, outputs/stage_c_rn_analysis.json, logs/arm1_claims_chain.jsonl, logs/g5_claims_chain.jsonl",
+        "※ 出典: docs/preregistration.md, docs/related_work.md 第 3.3 節（誤り全 8 件）, outputs/stage_c_rn_analysis.json, logs/arm1_claims_chain.jsonl, logs/g5_claims_chain.jsonl",
         ha="center",
         va="center",
         fontsize=7.8,
@@ -1475,13 +1498,14 @@ def main() -> None:
         "font_used": font_used,
         "third_party_or_submitted_coordinates_plotted": False,
         "error_log_reconciliation": {
-            "source": "docs/related_work.md Section 3.3 (#1-#7)",
-            "gemini_5_items": [
+            "source": "docs/related_work.md Section 3.3 (#1-#8)",
+            "gemini_6_items": [
                 "#1 Gemini（文章）: 12 桁についての言い過ぎ",
                 "#2 Gemini（実装）: Arm0′ の欠陥を dev N=1014 で 2 回修正",
                 "#3 Gemini（文章）: 対象行の名前の逆転",
                 "#4 Gemini（文章）: 無作為比較なしの有効性断定",
                 "#5 Gemini（手順）: テスト失敗で止まらず・停止分岐で完了印",
+                "#8 Gemini（実装・図）: 説明用アニメーション途中の 1 段階に 4.5×10⁻³ 重なった配置を選んでいた（独立検証が発見・修正）",
             ],
             "both_gemini_and_supervisor_1_item": [
                 "#6 Gemini と監督側（出典）: 補題から導いた上界を Agarwal 論文の記載・既知として扱った",

@@ -25,6 +25,7 @@ from PIL import Image
 
 from src.exploratory_eval_ablation import verify_frozen_code_hashes
 from src.generate_gemini_challenge_visuals import build_synthetic_toy_trajectory
+from src.plot_feasibility import PLOT_FEASIBILITY_TOL, assert_feasible_for_plot
 
 FIG_DIR = Path("outputs/figures")
 OUT_GIF_PATH = FIG_DIR / "hero_3step_en.gif"
@@ -78,6 +79,9 @@ def _draw_packing(
 
     cmap = plt.get_cmap("YlGnBu")
     xs, ys, rs = state["xs"], state["ys"], state["rs"]
+    assert_feasible_for_plot(
+        xs, ys, rs, tol=PLOT_FEASIBILITY_TOL, label=f"hero_3step_en(n={int(state['n'])})"
+    )
     for i in range(int(state["n"])):
         norm_r = (float(rs[i]) - r_min_all) / max(r_max_all - r_min_all, 1e-6)
         norm_r = min(max(norm_r, 0.0), 1.0)
@@ -119,7 +123,7 @@ def _draw_ghost_square(ax: Any) -> None:
 
 
 def _build_3step_timeline(raw_frames: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """3 コマ横並びの 14 コマ時系列（合計 8.46 秒、最後 3.00 秒停止）を返す。"""
+    """3 コマ横並びの 15 コマ時系列（合計 8.49 秒、最後 3.00 秒停止）を返す。"""
     st1 = raw_frames[0]
     st2_final = raw_frames[3]
     st3_verified = raw_frames[-1]
@@ -163,8 +167,8 @@ def _build_3step_timeline(raw_frames: list[dict[str, Any]]) -> list[dict[str, An
         }
     )
 
-    # 3b. Optimize 進行（raw_frames[5..11]: 2.058 → 2.099 へ単調上昇）
-    for idx in range(5, 12):
+    # 3b. Optimize 進行（raw_frames[5..12]: 2.057 → 2.099 へ単調上昇）
+    for idx in range(5, 13):
         timeline.append(
             {
                 "p1": st1,
@@ -172,7 +176,7 @@ def _build_3step_timeline(raw_frames: list[dict[str, Any]]) -> list[dict[str, An
                 "p3": raw_frames[idx],
                 "active_panel": 3,
                 "p3_verified": False,
-                "duration_ms": 310,
+                "duration_ms": 275,
             }
         )
 
