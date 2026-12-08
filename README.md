@@ -1,5 +1,9 @@
 # 事前登録と独立検証に基づく大規模可変半径円充填（`csqv`）の事例研究
 
+![Gemini（Neon）が作った説明用アニメーション](outputs/figures/hero_toy_demo.gif)
+
+Gemini（Neon）が作った説明用アニメーション：円を 1 個足して全体を動かすと、半径の合計が増える
+
 単位正方形 $[-0.5, 0.5]^2$ に $N$ 個の可変半径の円を重なりなく配置し、半径の合計 $\sum_{i=1}^N r_i$ を最大化する最適化問題（Packomania 記号 `csqv`）を対象に、**LLM 支援の最適化結果を、事前登録・コード凍結・独立検証でどこまで信頼できるものにできるか**を検証したコード・事前登録文書・集計結果・図表の公開用パッケージです。
 
 > **重要な注記（座標とステータスについて）**
@@ -58,6 +62,9 @@ uv run --python 3.13 --with matplotlib --with pillow python -m src.generate_gemi
 
 # 図 ①〜④（SNS・note 向けミニマル版：自作トイ GIF + 4 枚の PNG）の再生成
 uv run --python 3.13 --with matplotlib --with pillow python -m src.generate_sns_visuals
+
+# 冒頭用アニメーション GIF（hero_toy_demo.gif）の再生成
+uv run --python 3.13 --with matplotlib --with pillow python -m src.generate_hero_gif
 ```
 
 ### 3.3 外部データを用いる完全再現（G0 監査・探索・$R(N)$ 分析）
