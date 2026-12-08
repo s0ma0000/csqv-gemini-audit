@@ -1,6 +1,6 @@
 # 事前登録と独立検証に基づく大規模可変半径円充填（`csqv`）の事例研究
 
-![Gemini（Neon）が作った説明用アニメーション](outputs/figures/hero_toy_demo.gif)
+![Gemini（Neon）が作った説明用アニメーション](outputs/figures/hero_3step_en.gif)
 
 Gemini（Neon）が作った説明用アニメーション：円を 1 個足して全体を動かすと、半径の合計が増える
 
@@ -63,7 +63,8 @@ uv run --python 3.13 --with matplotlib --with pillow python -m src.generate_gemi
 # 図 ①〜④（SNS・note 向けミニマル版：自作トイ GIF + 4 枚の PNG）の再生成
 uv run --python 3.13 --with matplotlib --with pillow python -m src.generate_sns_visuals
 
-# 冒頭用アニメーション GIF（hero_toy_demo.gif）の再生成
+# 冒頭用アニメーション GIF（hero_3step_en.gif / hero_toy_demo.gif）の再生成
+uv run --python 3.13 --with matplotlib --with pillow python -m src.generate_hero_3step_gif
 uv run --python 3.13 --with matplotlib --with pillow python -m src.generate_hero_gif
 ```
 
