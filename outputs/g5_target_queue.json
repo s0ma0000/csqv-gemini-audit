@@ -1,0 +1,1222 @@
+{
+  "gate": "G5_TARGET_QUEUE",
+  "timestamp_utc": "2026-12-05T11:15:53.181217+00:00",
+  "total_queued": 120,
+  "stage_b_count": 0,
+  "stage_c_count": 120,
+  "excluded_current_11": [
+    585,
+    687,
+    741,
+    762,
+    785,
+    1014,
+    1027,
+    1091,
+    1101,
+    1157,
+    1397
+  ],
+  "entries": [
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1305,
+      "start_mode": "from_n",
+      "r_frontier": -0.11797649933946892,
+      "local_dip": -0.00682961805748343,
+      "hill_lead_over_packo": 2.5109781884473094e-05,
+      "target_12d": "19.291326699030",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1304,
+      "start_mode": "from_n",
+      "r_frontier": -0.1178820270404455,
+      "local_dip": -0.006735145758460001,
+      "hill_lead_over_packo": 0.00020443540376254636,
+      "target_12d": "19.283983231528",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1166,
+      "start_mode": "from_n",
+      "r_frontier": -0.11769686874975338,
+      "local_dip": -0.003917974222444373,
+      "hill_lead_over_packo": 0.000779885968487812,
+      "target_12d": "18.228834327570",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 1306,
+      "start_mode": "from_n",
+      "r_frontier": -0.11769498233239059,
+      "local_dip": -0.006548101050405097,
+      "hill_lead_over_packo": 0.0003654782922614258,
+      "target_12d": "19.299043306598",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 1307,
+      "start_mode": "from_n",
+      "r_frontier": -0.11715695971811843,
+      "local_dip": -0.006010078436132937,
+      "hill_lead_over_packo": 0.0007580117508404479,
+      "target_12d": "19.307013573806",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 813,
+      "start_mode": "from_n",
+      "r_frontier": -0.11681061695941336,
+      "local_dip": -0.005972734455968964,
+      "hill_lead_over_packo": 0.0005712467909952556,
+      "target_12d": "15.202878819370",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1165,
+      "start_mode": "from_n",
+      "r_frontier": -0.1170008614562659,
+      "local_dip": -0.0032219669289568903,
+      "hill_lead_over_packo": 3.2708330403146844e-05,
+      "target_12d": "18.221661352646",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 1142,
+      "start_mode": "from_n",
+      "r_frontier": -0.11610853319518386,
+      "local_dip": -0.005291593677449094,
+      "hill_lead_over_packo": 0.0004897936941104092,
+      "target_12d": "18.040625856757",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 1301,
+      "start_mode": "from_n",
+      "r_frontier": -0.1164187500023706,
+      "local_dip": -0.005271868720385112,
+      "hill_lead_over_packo": 0.0006828893405611283,
+      "target_12d": "19.263115560911",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 1302,
+      "start_mode": "from_n",
+      "r_frontier": -0.11575083634565964,
+      "local_dip": -0.004603955063674142,
+      "hill_lead_over_packo": 0.0007862788559111155,
+      "target_12d": "19.271229981782",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 876,
+      "start_mode": "from_n",
+      "r_frontier": -0.11487862524913046,
+      "local_dip": -0.004555018521684925,
+      "hill_lead_over_packo": 0.0007018997899342465,
+      "target_12d": "15.787304177909",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 240,
+      "start_mode": "from_n",
+      "r_frontier": -0.11029519199552938,
+      "local_dip": -0.00438657188982744,
+      "hill_lead_over_packo": 0.00023484830210504683,
+      "target_12d": "8.213287708580",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 370,
+      "start_mode": "from_n",
+      "r_frontier": -0.11005978965853926,
+      "local_dip": -0.004263955656353721,
+      "hill_lead_over_packo": 0.0001852569203716375,
+      "target_12d": "10.224822880216",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1141,
+      "start_mode": "from_n",
+      "r_frontier": -0.11467805514295754,
+      "local_dip": -0.0038611156252227746,
+      "hill_lead_over_packo": 0.0007999714656529442,
+      "target_12d": "18.034105060336",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 80,
+      "start_mode": "from_n",
+      "r_frontier": -0.10974593068950857,
+      "local_dip": -0.0042587468288427105,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "4.695876897580",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1174,
+      "start_mode": "from_n",
+      "r_frontier": -0.11458334377470598,
+      "local_dip": -0.001654682473854141,
+      "hill_lead_over_packo": 0.0007636587011316163,
+      "target_12d": "18.294778622744",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 241,
+      "start_mode": "from_n",
+      "r_frontier": -0.11010600371191102,
+      "local_dip": -0.004197383606209082,
+      "hill_lead_over_packo": 0.00016351924553312293,
+      "target_12d": "8.230799668777",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1175,
+      "start_mode": "from_n",
+      "r_frontier": -0.11439191827983772,
+      "local_dip": -0.0016068583590657382,
+      "hill_lead_over_packo": 5.1556049916054545e-05,
+      "target_12d": "18.302808823117",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 239,
+      "start_mode": "from_n",
+      "r_frontier": -0.10999625237700268,
+      "local_dip": -0.00408763227130074,
+      "hill_lead_over_packo": 9.22468979257e-05,
+      "target_12d": "8.196227749428",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1176,
+      "start_mode": "from_n",
+      "r_frontier": -0.11437835836659395,
+      "local_dip": -0.0015932984458219696,
+      "hill_lead_over_packo": 0.0009231766093005058,
+      "target_12d": "18.310657822968",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 81,
+      "start_mode": "from_n",
+      "r_frontier": -0.10953095802893864,
+      "local_dip": -0.004043774168272785,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "4.726033735177",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1182,
+      "start_mode": "from_n",
+      "r_frontier": -0.11356608767281338,
+      "local_dip": -0.0010075887480919532,
+      "hill_lead_over_packo": 0.0008428546513560107,
+      "target_12d": "18.358412937084",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 369,
+      "start_mode": "from_n",
+      "r_frontier": -0.10978790047396833,
+      "local_dip": -0.004037235831612557,
+      "hill_lead_over_packo": 0.0002319535658592527,
+      "target_12d": "10.211119262440",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1188,
+      "start_mode": "from_n",
+      "r_frontier": -0.11345909395310076,
+      "local_dip": -0.0003646362762090849,
+      "hill_lead_over_packo": 0.0006937913452042186,
+      "target_12d": "18.405343780386",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 271,
+      "start_mode": "from_n",
+      "r_frontier": -0.10999911264117442,
+      "local_dip": -0.004027643823252672,
+      "hill_lead_over_packo": 1.4715929075843454e-05,
+      "target_12d": "8.734827707325",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1186,
+      "start_mode": "from_n",
+      "r_frontier": -0.11342199322023055,
+      "local_dip": -0.0003275355433388777,
+      "hill_lead_over_packo": 0.00027056631231840185,
+      "target_12d": "18.389786096985",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 368,
+      "start_mode": "from_n",
+      "r_frontier": -0.10973370544335233,
+      "local_dip": -0.003983040800996554,
+      "hill_lead_over_packo": 1.8466053332129205e-05,
+      "target_12d": "10.197179000643",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1177,
+      "start_mode": "from_n",
+      "r_frontier": -0.11334385766466763,
+      "local_dip": -0.0007853587399462014,
+      "hill_lead_over_packo": 0.00076617111443861,
+      "target_12d": "18.319524432921",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1178,
+      "start_mode": "from_n",
+      "r_frontier": -0.11329854643874862,
+      "local_dip": -0.0007400475140271895,
+      "hill_lead_over_packo": 0.000936705697455781,
+      "target_12d": "18.327398526955",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 237,
+      "start_mode": "from_n",
+      "r_frontier": -0.10977991795496095,
+      "local_dip": -0.003871297849259006,
+      "hill_lead_over_packo": 6.783068308085844e-05,
+      "target_12d": "8.161616995443",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 806,
+      "start_mode": "from_n",
+      "r_frontier": -0.11325577952482058,
+      "local_dip": -0.002417897021376181,
+      "hill_lead_over_packo": 0.0007514267087546786,
+      "target_12d": "15.140339156864",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1372,
+      "start_mode": "from_n",
+      "r_frontier": -0.11316762843828838,
+      "local_dip": -0.0035898122786266196,
+      "hill_lead_over_packo": 2.5844964777935342e-05,
+      "target_12d": "19.788146013231",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 65,
+      "start_mode": "from_n",
+      "r_frontier": -0.10886039271049755,
+      "local_dip": -0.0038141990346564902,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "4.222869486756",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1179,
+      "start_mode": "from_n",
+      "r_frontier": -0.11309445767689168,
+      "local_dip": -0.0005359587521702458,
+      "hill_lead_over_packo": 0.00045061894410802935,
+      "target_12d": "18.335428076317",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 238,
+      "start_mode": "from_n",
+      "r_frontier": -0.10971005747852439,
+      "local_dip": -0.0038014373728224443,
+      "hill_lead_over_packo": 9.783272553771356e-05,
+      "target_12d": "8.179118691722",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1045,
+      "start_mode": "from_n",
+      "r_frontier": -0.11238885252171693,
+      "local_dip": -0.0025082281925925126,
+      "hill_lead_over_packo": 1.4061056123233971e-05,
+      "target_12d": "17.256131972568",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 82,
+      "start_mode": "from_n",
+      "r_frontier": -0.10927399633011925,
+      "local_dip": -0.0037868124694533933,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "4.756048298932",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1380,
+      "start_mode": "from_n",
+      "r_frontier": -0.11227717071730786,
+      "local_dip": -0.0027103562362870426,
+      "hill_lead_over_packo": 0.0006577364413668619,
+      "target_12d": "19.846973460026",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 213,
+      "start_mode": "from_n",
+      "r_frontier": -0.109846944138504,
+      "local_dip": -0.0037643305680469114,
+      "hill_lead_over_packo": 0.00015033034946971204,
+      "target_12d": "7.731568978301",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 528,
+      "start_mode": "from_n",
+      "r_frontier": -0.1122517852093795,
+      "local_dip": -0.002474830085027413,
+      "hill_lead_over_packo": 0.0006429178774904887,
+      "target_12d": "12.233616797683",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 67,
+      "start_mode": "from_n",
+      "r_frontier": -0.10831418026630922,
+      "local_dip": -0.003756929364382225,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "4.289552804745",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1289,
+      "start_mode": "from_n",
+      "r_frontier": -0.11208505121534132,
+      "local_dip": 5.1866788621360294e-05,
+      "hill_lead_over_packo": 0.00037006726795695824,
+      "target_12d": "19.177866957349",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 371,
+      "start_mode": "from_n",
+      "r_frontier": -0.10978981829736227,
+      "local_dip": -0.0037499349038256913,
+      "hill_lead_over_packo": 0.0001129175786559,
+      "target_12d": "10.239049485445",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 915,
+      "start_mode": "from_n",
+      "r_frontier": -0.11206945469210446,
+      "local_dip": -0.0017017576756478692,
+      "hill_lead_over_packo": 0.0004980464616503145,
+      "target_12d": "16.140245708209",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 52,
+      "start_mode": "from_n",
+      "r_frontier": -0.10818387752762358,
+      "local_dip": -0.0037110222887817845,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "3.766233110734",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 867,
+      "start_mode": "from_n",
+      "r_frontier": -0.11189903143062076,
+      "local_dip": -0.0015754247031752183,
+      "hill_lead_over_packo": 0.00021943263607242009,
+      "target_12d": "15.708383573305",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 212,
+      "start_mode": "from_n",
+      "r_frontier": -0.10976849823381941,
+      "local_dip": -0.003685884663362324,
+      "hill_lead_over_packo": 0.0003539458072404144,
+      "target_12d": "7.713218689158",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 868,
+      "start_mode": "from_n",
+      "r_frontier": -0.11188502095847279,
+      "local_dip": -0.00156141423102725,
+      "hill_lead_over_packo": 0.00021591364909753137,
+      "target_12d": "15.717518531554",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 270,
+      "start_mode": "from_n",
+      "r_frontier": -0.10962901733485016,
+      "local_dip": -0.0036575485169284133,
+      "hill_lead_over_packo": 0.00032692425828537733,
+      "target_12d": "8.718863851813",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1270,
+      "start_mode": "from_n",
+      "r_frontier": -0.1118727320554801,
+      "local_dip": 0.0003446008977069648,
+      "hill_lead_over_packo": 0.000919917646230637,
+      "target_12d": "19.035383492673",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 367,
+      "start_mode": "from_n",
+      "r_frontier": -0.10938077143069044,
+      "local_dip": -0.0036301067883346694,
+      "hill_lead_over_packo": 8.123249380157069e-05,
+      "target_12d": "10.183518450669",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 530,
+      "start_mode": "from_n",
+      "r_frontier": -0.11181787125987509,
+      "local_dip": -0.0020409161355229993,
+      "hill_lead_over_packo": 0.00035943641981181333,
+      "target_12d": "12.257410937977",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 161,
+      "start_mode": "from_n",
+      "r_frontier": -0.10983481683519201,
+      "local_dip": -0.0036250402585064345,
+      "hill_lead_over_packo": 4.7688975091155045e-05,
+      "target_12d": "6.707547134454",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 866,
+      "start_mode": "from_n",
+      "r_frontier": -0.11172838097421495,
+      "local_dip": -0.001404774246769408,
+      "hill_lead_over_packo": 0.00028102273595347304,
+      "target_12d": "15.699428014404",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 66,
+      "start_mode": "from_n",
+      "r_frontier": -0.10817420443175009,
+      "local_dip": -0.0036169535298230943,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "4.256749492869",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 865,
+      "start_mode": "from_n",
+      "r_frontier": -0.11166185616894374,
+      "local_dip": -0.0013382494414981988,
+      "hill_lead_over_packo": 0.00022338723682444606,
+      "target_12d": "15.690363059155",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 242,
+      "start_mode": "from_n",
+      "r_frontier": -0.10952247325770192,
+      "local_dip": -0.0036138531519999822,
+      "hill_lead_over_packo": 6.4391798161e-06,
+      "target_12d": "8.248670068910",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1290,
+      "start_mode": "from_n",
+      "r_frontier": -0.11158688255897632,
+      "local_dip": 0.0004981686563649973,
+      "hill_lead_over_packo": 0.00036181352551889587,
+      "target_12d": "19.185846201334",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 272,
+      "start_mode": "from_n",
+      "r_frontier": -0.10958265770065789,
+      "local_dip": -0.0036111888827361494,
+      "hill_lead_over_packo": 0.00021557598180540452,
+      "target_12d": "8.751548004342",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1366,
+      "start_mode": "from_n",
+      "r_frontier": -0.11135425248835623,
+      "local_dip": -0.0013668664074194536,
+      "hill_lead_over_packo": 0.0006619712020282315,
+      "target_12d": "19.746395717146",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1026,
+      "start_mode": "from_n",
+      "r_frontier": -0.11132639565628787,
+      "local_dip": -0.001101809291180339,
+      "hill_lead_over_packo": 0.0001168322615744649,
+      "target_12d": "17.098574478384",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 406,
+      "start_mode": "from_n",
+      "r_frontier": -0.10912156686326381,
+      "local_dip": -0.003532238397195922,
+      "hill_lead_over_packo": 0.0003650038681499348,
+      "target_12d": "10.716870519107",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 802,
+      "start_mode": "from_n",
+      "r_frontier": -0.1112542832336186,
+      "local_dip": -0.0006758207673090849,
+      "hill_lead_over_packo": 0.0001839622763267423,
+      "target_12d": "15.104443464324",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 160,
+      "start_mode": "from_n",
+      "r_frontier": -0.10965576417224517,
+      "local_dip": -0.0034459875955595853,
+      "hill_lead_over_packo": 9.9091147244913e-05,
+      "target_12d": "6.686521215216",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1205,
+      "start_mode": "from_n",
+      "r_frontier": -0.11123990357488636,
+      "local_dip": 0.0013185953498350694,
+      "hill_lead_over_packo": 0.00018926831087219626,
+      "target_12d": "18.539592174023",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 50,
+      "start_mode": "from_n",
+      "r_frontier": -0.10746602744396273,
+      "local_dip": -0.0034086617650202072,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "3.691712400814",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1367,
+      "start_mode": "from_n",
+      "r_frontier": -0.11117896939469327,
+      "local_dip": -0.0012303502176431447,
+      "hill_lead_over_packo": 8.060762847990486e-05,
+      "target_12d": "19.753838246583",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 162,
+      "start_mode": "from_n",
+      "r_frontier": -0.10960886141721729,
+      "local_dip": -0.0033990848405317103,
+      "hill_lead_over_packo": 1.129036611563e-05,
+      "target_12d": "6.728912309447",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 931,
+      "start_mode": "from_n",
+      "r_frontier": -0.11110128497119907,
+      "local_dip": -0.0002361084630071314,
+      "hill_lead_over_packo": 0.000377792703537595,
+      "target_12d": "16.282694807081",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 211,
+      "start_mode": "from_n",
+      "r_frontier": -0.10946186186183275,
+      "local_dip": -0.003379248291375661,
+      "hill_lead_over_packo": 0.0005158003025752,
+      "target_12d": "7.695053074988",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1368,
+      "start_mode": "from_n",
+      "r_frontier": -0.11105622005696426,
+      "local_dip": -0.0011526213162824234,
+      "hill_lead_over_packo": 0.0008088629544162105,
+      "target_12d": "19.761225584650",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 214,
+      "start_mode": "from_n",
+      "r_frontier": -0.10945402972328644,
+      "local_dip": -0.0033714161528293485,
+      "hill_lead_over_packo": 8.301507386198084e-05,
+      "target_12d": "7.750347418360",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 930,
+      "start_mode": "from_n",
+      "r_frontier": -0.1110066379931044,
+      "local_dip": -3.304700799394711e-05,
+      "hill_lead_over_packo": 6.5024098549256e-05,
+      "target_12d": "16.273982686788",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 269,
+      "start_mode": "from_n",
+      "r_frontier": -0.10926874411561568,
+      "local_dip": -0.0032972752976939412,
+      "hill_lead_over_packo": 0.00019959333597416277,
+      "target_12d": "8.702859898046",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1449,
+      "start_mode": "from_n",
+      "r_frontier": -0.11098874318640244,
+      "local_dip": -0.002028691637773375,
+      "hill_lead_over_packo": 0.00043796755244705803,
+      "target_12d": "20.341157110681",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 236,
+      "start_mode": "from_n",
+      "r_frontier": -0.10919808818281504,
+      "local_dip": -0.0032894680771130974,
+      "hill_lead_over_packo": 0.0003471887120441591,
+      "target_12d": "8.144730174431",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1288,
+      "start_mode": "from_n",
+      "r_frontier": -0.11088392219674018,
+      "local_dip": 0.0013334107564468844,
+      "hill_lead_over_packo": 0.0007640267989780031,
+      "target_12d": "19.171584108585",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 63,
+      "start_mode": "from_n",
+      "r_frontier": -0.10875911957708564,
+      "local_dip": -0.003271935716419788,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "4.155808089352",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 863,
+      "start_mode": "from_n",
+      "r_frontier": -0.11083853687431862,
+      "local_dip": -0.0005149301468730799,
+      "hill_lead_over_packo": 8.669671822896183e-05,
+      "target_12d": "15.672907569653",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 51,
+      "start_mode": "from_n",
+      "r_frontier": -0.10732403600599721,
+      "local_dip": -0.003266670327054688,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "3.729658093785",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1156,
+      "start_mode": "from_n",
+      "r_frontier": -0.11081693951773476,
+      "local_dip": 0.0029619550095742464,
+      "hill_lead_over_packo": 2.019186947787346e-05,
+      "target_12d": "18.156871901482",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 407,
+      "start_mode": "from_n",
+      "r_frontier": -0.10928500196673989,
+      "local_dip": -0.0032451185732033094,
+      "hill_lead_over_packo": 8.370491642598409e-05,
+      "target_12d": "10.730031386998",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 535,
+      "start_mode": "from_n",
+      "r_frontier": -0.1107742368843883,
+      "local_dip": -0.0008792870256935925,
+      "hill_lead_over_packo": 0.0009959462018207994,
+      "target_12d": "12.316663029432",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 210,
+      "start_mode": "from_n",
+      "r_frontier": -0.10931972850193453,
+      "local_dip": -0.003237114931477436,
+      "hill_lead_over_packo": 0.00038190384208833857,
+      "target_12d": "7.676679132589",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 932,
+      "start_mode": "from_n",
+      "r_frontier": -0.11071445264061192,
+      "local_dip": 0.00014180483357886797,
+      "hill_lead_over_packo": 0.0008374313345362713,
+      "target_12d": "16.291883678216",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 998,
+      "start_mode": "from_n",
+      "r_frontier": -0.11059061904456109,
+      "local_dip": -0.0012165296198903552,
+      "hill_lead_over_packo": 0.0005452174831135164,
+      "target_12d": "16.862852883251",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 334,
+      "start_mode": "from_n",
+      "r_frontier": -0.10889943183496184,
+      "local_dip": -0.003196864509398975,
+      "hill_lead_over_packo": 1.0004867355313151e-05,
+      "target_12d": "9.710341626142",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 574,
+      "start_mode": "from_n",
+      "r_frontier": -0.11058970104750768,
+      "local_dip": -0.0010621208490772388,
+      "hill_lead_over_packo": 0.0006729478460274775,
+      "target_12d": "12.761843140394",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 442,
+      "start_mode": "from_n",
+      "r_frontier": -0.10933903771345994,
+      "local_dip": -0.003151973962408114,
+      "hill_lead_over_packo": 0.0006571710970082133,
+      "target_12d": "11.186430501849",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 927,
+      "start_mode": "from_n",
+      "r_frontier": -0.11056890088276848,
+      "local_dip": 0.00040451460348171764,
+      "hill_lead_over_packo": 8.729049173040702e-05,
+      "target_12d": "16.247971674896",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 273,
+      "start_mode": "from_n",
+      "r_frontier": -0.10910492342607918,
+      "local_dip": -0.003133454608157435,
+      "hill_lead_over_packo": 0.00011191365078197902,
+      "target_12d": "8.768299637840",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 926,
+      "start_mode": "from_n",
+      "r_frontier": -0.11056206951246812,
+      "local_dip": 0.00030310699572382027,
+      "hill_lead_over_packo": 0.00028192126440162486,
+      "target_12d": "16.239152748636",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 366,
+      "start_mode": "from_n",
+      "r_frontier": -0.10891998400677336,
+      "local_dip": -0.0031241500045878223,
+      "hill_lead_over_packo": 0.00028766758960096524,
+      "target_12d": "10.169946649125",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 916,
+      "start_mode": "from_n",
+      "r_frontier": -0.11054922240169646,
+      "local_dip": -0.0001815253852398696,
+      "hill_lead_over_packo": 0.0009679364947749689,
+      "target_12d": "16.150644561846",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 184,
+      "start_mode": "from_n",
+      "r_frontier": -0.10931047819405104,
+      "local_dip": -0.0031198391106392748,
+      "hill_lead_over_packo": 1.29803763256e-06,
+      "target_12d": "7.178777389378",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1316,
+      "start_mode": "from_n",
+      "r_frontier": -0.110533775549035,
+      "local_dip": 0.00012185659675961746,
+      "hill_lead_over_packo": 0.00022211559804944406,
+      "target_12d": "19.380399427527",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 304,
+      "start_mode": "from_n",
+      "r_frontier": -0.10908285687395695,
+      "local_dip": -0.003111388056035211,
+      "hill_lead_over_packo": 0.000318876763464,
+      "target_12d": "9.258800624298",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1365,
+      "start_mode": "from_n",
+      "r_frontier": -0.1105289010020276,
+      "local_dip": -0.0004527734829694319,
+      "hill_lead_over_packo": 9.34036413445089e-06,
+      "target_12d": "19.739951161755",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 303,
+      "start_mode": "from_n",
+      "r_frontier": -0.10906588241841418,
+      "local_dip": -0.0030944136004924377,
+      "hill_lead_over_packo": 0.00020183901741760283,
+      "target_12d": "9.243397203968",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 852,
+      "start_mode": "from_n",
+      "r_frontier": -0.11043228112827297,
+      "local_dip": -0.0005034799109134014,
+      "hill_lead_over_packo": 7.4510368674464e-05,
+      "target_12d": "15.572399563752",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 335,
+      "start_mode": "from_n",
+      "r_frontier": -0.10878864089142311,
+      "local_dip": -0.0030860735658602423,
+      "hill_lead_over_packo": 0.00012204521291302304,
+      "target_12d": "9.725140893596",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 573,
+      "start_mode": "from_n",
+      "r_frontier": -0.11041632036261097,
+      "local_dip": -0.0008887401641805293,
+      "hill_lead_over_packo": 9.141354140620797e-05,
+      "target_12d": "12.750798712550",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 372,
+      "start_mode": "from_n",
+      "r_frontier": -0.10934041735301231,
+      "local_dip": -0.003081717593406544,
+      "hill_lead_over_packo": 0.0003974419482354912,
+      "target_12d": "10.253436723417",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 581,
+      "start_mode": "from_n",
+      "r_frontier": -0.11038678896394769,
+      "local_dip": -0.0007464780792316439,
+      "hill_lead_over_packo": 0.00015253172379322397,
+      "target_12d": "12.840298644618",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 297,
+      "start_mode": "from_n",
+      "r_frontier": -0.10920292483609483,
+      "local_dip": -0.003078100456046118,
+      "hill_lead_over_packo": 1.782284155766555e-05,
+      "target_12d": "9.150198512334",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 928,
+      "start_mode": "from_n",
+      "r_frontier": -0.11036769701645659,
+      "local_dip": 0.0006058939686538617,
+      "hill_lead_over_packo": 2.144543603146341e-05,
+      "target_12d": "16.256993877287",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 336,
+      "start_mode": "from_n",
+      "r_frontier": -0.10878059652328749,
+      "local_dip": -0.0030780291977246244,
+      "hill_lead_over_packo": 0.00023165454454696527,
+      "target_12d": "9.739815507687",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 575,
+      "start_mode": "from_n",
+      "r_frontier": -0.1103667591343498,
+      "local_dip": -0.0008391789359193658,
+      "hill_lead_over_packo": 0.0005697567710057645,
+      "target_12d": "12.773274123474",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 138,
+      "start_mode": "from_n",
+      "r_frontier": -0.10938623740635658,
+      "local_dip": -0.003071370175876026,
+      "hill_lead_over_packo": 8.678135587912038e-05,
+      "target_12d": "6.202283000924",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 862,
+      "start_mode": "from_n",
+      "r_frontier": -0.11032360672744554,
+      "local_dip": 0.0,
+      "hill_lead_over_packo": 0.0002706155696226777,
+      "target_12d": "15.664275152694",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 163,
+      "start_mode": "from_n",
+      "r_frontier": -0.10927682609063409,
+      "local_dip": -0.003067049513948511,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "6.750318419910",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 373,
+      "start_mode": "from_n",
+      "r_frontier": -0.10946791214916732,
+      "local_dip": -0.0030652745377079543,
+      "hill_lead_over_packo": 0.00016753994840637153,
+      "target_12d": "10.267228344553",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1287,
+      "start_mode": "from_n",
+      "r_frontier": -0.11028627668256728,
+      "local_dip": 0.001931056270619777,
+      "hill_lead_over_packo": 0.0005050257703432204,
+      "target_12d": "19.164694870481",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 298,
+      "start_mode": "from_n",
+      "r_frontier": -0.10902847008331563,
+      "local_dip": -0.003057001265393891,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "9.165948085642",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 516,
+      "start_mode": "from_n",
+      "r_frontier": -0.11025442924356141,
+      "local_dip": -0.0004774741192093146,
+      "hill_lead_over_packo": 0.0007129179089250529,
+      "target_12d": "12.094513878714",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 97,
+      "start_mode": "from_n",
+      "r_frontier": -0.10932798887289959,
+      "local_dip": -0.0030493736869191407,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "5.182315239435",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 572,
+      "start_mode": "from_n",
+      "r_frontier": -0.1102527500803689,
+      "local_dip": -0.0007251698819384644,
+      "hill_lead_over_packo": 1.8358300238106935e-05,
+      "target_12d": "12.739734681362",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 98,
+      "start_mode": "from_n",
+      "r_frontier": -0.10932481275014783,
+      "local_dip": -0.00304619756416738,
+      "hill_lead_over_packo": 0.0,
+      "target_12d": "5.209524986811",
+      "target_owner": "Packomania_2026-11-17"
+    },
+    {
+      "priority": "C1_reachable_low_R",
+      "n": 1286,
+      "start_mode": "from_n",
+      "r_frontier": -0.11015270612826009,
+      "local_dip": 0.002064626824926974,
+      "hill_lead_over_packo": 0.0006636988802021905,
+      "target_12d": "19.157338648195",
+      "target_owner": "Hillenbrand_2026-12-01"
+    },
+    {
+      "priority": "C2_reachable_local_dip",
+      "n": 405,
+      "start_mode": "from_n",
+      "r_frontier": -0.10908555521086892,
+      "local_dip": -0.0030456718173323405,
+      "hill_lead_over_packo": 0.0005050661445253469,
+      "target_12d": "10.703565808396",
+      "target_owner": "Hillenbrand_2026-12-01"
+    }
+  ]
+}

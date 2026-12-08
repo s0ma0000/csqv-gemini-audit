@@ -1,0 +1,58 @@
+{
+  "gate": "G1",
+  "timestamp_utc": "2026-12-04T17:07:09.965893+00:00",
+  "elapsed_sec": 156.314,
+  "calibration_elapsed_sec": 19.587,
+  "distribution_elapsed_sec": 136.651,
+  "calibration": {
+    "calibrated_count": 36,
+    "impl_agree_count": 36,
+    "impl_mismatches": [],
+    "bruteforce_checked_count": 12,
+    "bruteforce_mismatches": [],
+    "contacts_match_html_count": 36,
+    "contacts_mismatches": [],
+    "tier1_pass_count": 7,
+    "tier2_pass_count": 36,
+    "target_22_tier1_pass_count": 0,
+    "target_22_tier2_pass_count": 22,
+    "runtime_sec_n501_fractions": 0.0701,
+    "runtime_sec_n501_mpmath": 0.0811,
+    "runtime_sec_n603_fractions": 0.0992,
+    "runtime_sec_n603_mpmath": 0.0997,
+    "runtime_sec_n5000_fractions": 1.4256,
+    "runtime_sec_n5000_mpmath": 1.7228
+  },
+  "wall_vs_pair_distribution": {
+    "wall_contacts_lt_3e12_total": 969020,
+    "wall_negative_overlap_count": 0,
+    "wall_exact_zero_count": 966980,
+    "wall_exact_zero_share": 0.9978947802934924,
+    "wall_positive_lt_3e12_count": 2040,
+    "wall_ulp_counts_le_10": {
+      "0": 966980,
+      "1": 2040
+    },
+    "pair_contacts_lt_3e12_total": 38630213,
+    "pair_negative_overlap_count": 19246026,
+    "pair_negative_overlap_share": 0.49821174944078095,
+    "pair_exact_zero_count": 19,
+    "pair_positive_lt_3e12_count": 19384168,
+    "pair_positive_lt_3e12_share": 0.5017877587162152,
+    "pair_lt_neg3e12_count": 0,
+    "pair_gap_histogram_0p5e12": {
+      "[-3.0, -2.5)e-12": 0,
+      "[-2.5, -2.0)e-12": 646,
+      "[-2.0, -1.5)e-12": 122142,
+      "[-1.5, -1.0)e-12": 1535859,
+      "[-1.0, -0.5)e-12": 6106811,
+      "[-0.5, +0.0)e-12": 11480522,
+      "[+0.0, +0.5)e-12": 11533359,
+      "[+0.5, +1.0)e-12": 6152027,
+      "[+1.0, +1.5)e-12": 1569167,
+      "[+1.5, +2.0)e-12": 128783,
+      "[+2.0, +2.5)e-12": 861,
+      "[+2.5, +3.0)e-12": 36
+    }
+  }
+}

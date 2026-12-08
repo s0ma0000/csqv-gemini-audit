@@ -1,0 +1,498 @@
+{
+  "gate": "PRE_G3_ARM0_PRIME_DEV1_TIMING",
+  "timestamp_utc": "2026-12-04T17:48:03.726113+00:00",
+  "dev_row_n": 1014,
+  "parent_n": 1013,
+  "seed": 20262219,
+  "tested_budget_sec": 60.0,
+  "elapsed_sec": 61.3557,
+  "restarts_completed": 47,
+  "verified_tier1_aprime_hits": 23,
+  "rule_threshold_restarts": 5,
+  "selected_g3_budget_sec": 60.0,
+  "restart_sec_min": 0.2085,
+  "restart_sec_median": 1.2511,
+  "restart_sec_max": 1.7961,
+  "static_arm0_r_gap": "0.00490275353618413835171551001661109168310714339570",
+  "static_arm0_sum_shrunk": "16.9989815725578590396560676764347746017986",
+  "best_sum_shrunk_40d": "16.9989815725578590396560676764347746017986",
+  "best_gain_over_static_arm0": "0.000000000000000",
+  "best_contacts_a_prime": 3042,
+  "best_tier1_a_prime_pass": true,
+  "best_tier2_12d_pass": true,
+  "best_impl_agree_a_prime": true,
+  "best_source": "iter0_static_arm0",
+  "arm0_prime_solver_sha256": "bd921604d13943831d68894645a3506fa64599c8882da7c8468d9e9c72b99077",
+  "restart_logs": [
+    {
+      "restart": 1,
+      "init_mode": "void_1",
+      "patch_size": 15,
+      "sigma": 0.00063912,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 0.2085
+    },
+    {
+      "restart": 2,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 10,
+      "sigma": 0.00107137,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.6937
+    },
+    {
+      "restart": 3,
+      "init_mode": "void_2",
+      "patch_size": 10,
+      "sigma": 0.00039511,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.6805
+    },
+    {
+      "restart": 4,
+      "init_mode": "incumbent_c3",
+      "patch_size": 15,
+      "sigma": 0.00036124,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9989815725578590396560676764347746017986",
+      "elapsed_restart_sec": 0.8022
+    },
+    {
+      "restart": 5,
+      "init_mode": "void_2",
+      "patch_size": 10,
+      "sigma": 0.00070625,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.661
+    },
+    {
+      "restart": 6,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 10,
+      "sigma": 0.00049033,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.6778
+    },
+    {
+      "restart": 7,
+      "init_mode": "void_5",
+      "patch_size": 10,
+      "sigma": 0.00095986,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9983718657287544299902585949312241617028",
+      "elapsed_restart_sec": 0.7728
+    },
+    {
+      "restart": 8,
+      "init_mode": "incumbent_c2",
+      "patch_size": 10,
+      "sigma": 0.00097815,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9989815725578590396560676764347746017986",
+      "elapsed_restart_sec": 0.7685
+    },
+    {
+      "restart": 9,
+      "init_mode": "void_3",
+      "patch_size": 22,
+      "sigma": 0.00068048,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9985309101321595468223444047464907810716",
+      "elapsed_restart_sec": 0.9105
+    },
+    {
+      "restart": 10,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 15,
+      "sigma": 0.0004618,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7201
+    },
+    {
+      "restart": 11,
+      "init_mode": "void_3",
+      "patch_size": 15,
+      "sigma": 0.00030852,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9985309101321595468223444047464907810716",
+      "elapsed_restart_sec": 0.7998
+    },
+    {
+      "restart": 12,
+      "init_mode": "incumbent_c3",
+      "patch_size": 22,
+      "sigma": 0.00041811,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9989815725578590396560676764347746017986",
+      "elapsed_restart_sec": 0.8374
+    },
+    {
+      "restart": 13,
+      "init_mode": "void_0",
+      "patch_size": 10,
+      "sigma": 0.0003797,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7161
+    },
+    {
+      "restart": 14,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 10,
+      "sigma": 0.00073417,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7174
+    },
+    {
+      "restart": 15,
+      "init_mode": "void_5",
+      "patch_size": 10,
+      "sigma": 0.00145451,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9983718657287544299902585949312241617028",
+      "elapsed_restart_sec": 0.79
+    },
+    {
+      "restart": 16,
+      "init_mode": "incumbent_c6",
+      "patch_size": 22,
+      "sigma": 0.00094566,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9989815725578590396560676764347746017986",
+      "elapsed_restart_sec": 0.8455
+    },
+    {
+      "restart": 17,
+      "init_mode": "void_1",
+      "patch_size": 10,
+      "sigma": 0.00089883,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.6599
+    },
+    {
+      "restart": 18,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 22,
+      "sigma": 0.00058303,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7624
+    },
+    {
+      "restart": 19,
+      "init_mode": "void_6",
+      "patch_size": 15,
+      "sigma": 0.00105877,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9983709318208149908005879864121424435448",
+      "elapsed_restart_sec": 0.7994
+    },
+    {
+      "restart": 20,
+      "init_mode": "incumbent_c7",
+      "patch_size": 22,
+      "sigma": 0.00042502,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.2511
+    },
+    {
+      "restart": 21,
+      "init_mode": "void_3",
+      "patch_size": 15,
+      "sigma": 0.00120753,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9985309101321595468223444047464907810716",
+      "elapsed_restart_sec": 0.7988
+    },
+    {
+      "restart": 22,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 22,
+      "sigma": 0.00115552,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7858
+    },
+    {
+      "restart": 23,
+      "init_mode": "void_5",
+      "patch_size": 15,
+      "sigma": 0.00128845,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9983718657287544299902585949312241617028",
+      "elapsed_restart_sec": 0.7946
+    },
+    {
+      "restart": 24,
+      "init_mode": "incumbent_c6",
+      "patch_size": 10,
+      "sigma": 0.00139482,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9989815725578590396560676764347746017986",
+      "elapsed_restart_sec": 0.8256
+    },
+    {
+      "restart": 25,
+      "init_mode": "void_5",
+      "patch_size": 22,
+      "sigma": 0.00135849,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9983718657287544299902585949312241617028",
+      "elapsed_restart_sec": 0.8544
+    },
+    {
+      "restart": 26,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 10,
+      "sigma": 0.0010778,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7961
+    },
+    {
+      "restart": 27,
+      "init_mode": "void_2",
+      "patch_size": 15,
+      "sigma": 0.00055611,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7024
+    },
+    {
+      "restart": 28,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 10,
+      "sigma": 0.0012682,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.696
+    },
+    {
+      "restart": 29,
+      "init_mode": "void_2",
+      "patch_size": 10,
+      "sigma": 0.00094801,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.6581
+    },
+    {
+      "restart": 30,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 22,
+      "sigma": 0.00136332,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7672
+    },
+    {
+      "restart": 31,
+      "init_mode": "void_5",
+      "patch_size": 22,
+      "sigma": 0.00026218,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9983718657287544299902585949312241617028",
+      "elapsed_restart_sec": 0.8591
+    },
+    {
+      "restart": 32,
+      "init_mode": "incumbent_c6",
+      "patch_size": 10,
+      "sigma": 0.00077562,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9989815725578590396560676764347746017986",
+      "elapsed_restart_sec": 0.7965
+    },
+    {
+      "restart": 33,
+      "init_mode": "void_3",
+      "patch_size": 15,
+      "sigma": 0.00035471,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9985309101321595468223444047464907810716",
+      "elapsed_restart_sec": 0.827
+    },
+    {
+      "restart": 34,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 10,
+      "sigma": 0.00122593,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7377
+    },
+    {
+      "restart": 35,
+      "init_mode": "void_1",
+      "patch_size": 15,
+      "sigma": 0.00102934,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7636
+    },
+    {
+      "restart": 36,
+      "init_mode": "incumbent_c5",
+      "patch_size": 10,
+      "sigma": 0.00116461,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9989815725578590396560676764347746017986",
+      "elapsed_restart_sec": 0.7616
+    },
+    {
+      "restart": 37,
+      "init_mode": "void_2",
+      "patch_size": 15,
+      "sigma": 0.00131329,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.6952
+    },
+    {
+      "restart": 38,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 15,
+      "sigma": 0.00059291,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7026
+    },
+    {
+      "restart": 39,
+      "init_mode": "void_4",
+      "patch_size": 10,
+      "sigma": 0.00119422,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9983753165770285982841455753458594194556",
+      "elapsed_restart_sec": 0.7794
+    },
+    {
+      "restart": 40,
+      "init_mode": "incumbent_c7",
+      "patch_size": 15,
+      "sigma": 0.00062798,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9989815725578590396560676764347746017986",
+      "elapsed_restart_sec": 0.7765
+    },
+    {
+      "restart": 41,
+      "init_mode": "void_6",
+      "patch_size": 15,
+      "sigma": 0.00046096,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9983709318208149908005879864121424435448",
+      "elapsed_restart_sec": 0.8274
+    },
+    {
+      "restart": 42,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 15,
+      "sigma": 0.000819,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.6973
+    },
+    {
+      "restart": 43,
+      "init_mode": "void_1",
+      "patch_size": 10,
+      "sigma": 0.00128776,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.6856
+    },
+    {
+      "restart": 44,
+      "init_mode": "incumbent_c2",
+      "patch_size": 22,
+      "sigma": 0.00140962,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9989815725578590396560676764347746017986",
+      "elapsed_restart_sec": 0.8581
+    },
+    {
+      "restart": 45,
+      "init_mode": "void_7",
+      "patch_size": 10,
+      "sigma": 0.0009474,
+      "status": "tier1_aprime_ok(tol=1e-08,global:converged)",
+      "improved": false,
+      "cand_sum_shrunk": "16.9983654117385135896754997746324013583533",
+      "elapsed_restart_sec": 0.7738
+    },
+    {
+      "restart": 46,
+      "init_mode": "incumbent_c1013",
+      "patch_size": 22,
+      "sigma": 0.00066882,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.7888
+    },
+    {
+      "restart": 47,
+      "init_mode": "void_1",
+      "patch_size": 10,
+      "sigma": 0.00038575,
+      "status": "polish_or_verify_failed",
+      "improved": false,
+      "cand_sum_shrunk": "",
+      "elapsed_restart_sec": 1.6851
+    }
+  ]
+}

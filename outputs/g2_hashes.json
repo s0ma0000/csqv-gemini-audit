@@ -1,0 +1,26 @@
+{
+  "docs/preregistration.md": {
+    "sha256": "1f68f8b25268bc69b5933fa47070548ff58dd628a157dbf8b97aca705ae3744b",
+    "bytes": 10081
+  },
+  "src/arm0_solver.py": {
+    "sha256": "60985b4f9879dcae8a2ce80175d1a28305a95d6ed1328fef5ccbf7906db2c019",
+    "bytes": 38019
+  },
+  "src/g2_run_arm0.py": {
+    "sha256": "79d36e71e7da06ae6b03c2cb3ae62d4593e4d8d560511df678e1bd0304b2f2a1",
+    "bytes": 13782
+  },
+  "tests/test_arm0_solver.py": {
+    "sha256": "8bf29c23020c253dcd8845fae131092a27908141654ed05eeaafe023ab77f1fe",
+    "bytes": 3052
+  },
+  "outputs/g2_results.csv": {
+    "sha256": "c65bdc6d9efffe1e17d9ac3eace76034b6997df491b162b6e0f9bd37bd4233d0",
+    "bytes": 1102
+  },
+  "outputs/g2_summary.json": {
+    "sha256": "e60373d4ad4b8c3681e9fe2ca43f862b87b1023978199389a7edce961de97d64",
+    "bytes": 9175
+  }
+}

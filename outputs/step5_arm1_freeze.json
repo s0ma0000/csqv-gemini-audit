@@ -1,0 +1,23 @@
+{
+  "gate": "STEP5_ARM1_FREEZE",
+  "timestamp_utc": "2026-12-05T05:58:02.222659+00:00",
+  "selected_variant_id": "v6_mech_slp_rescue",
+  "selection_basis": "dev 8 行すべてで Arm0′ を ΔS/r_gap >= 0.05 上回り（8/8 行、最小 +0.1389、平均 +0.3611、中央値 +0.3385）、全 8 変種中最多勝・最高平均・最高中央値かつ検証器合格率 62/62 (100%)、全行 KKT 残差 < 2e-14。",
+  "eval_executed": false,
+  "frozen_arm1_files_sha256": {
+    "src/arm1_frozen.py": "3f05f1fc797b9de0d58e6b6e493d54cfca22fb081d234763a47372a9dbe47c44",
+    "src/arm1_variants.py": "14741ebc24975735a60680b84970112ecc2f9e964e11b72010c749fc7551e38d"
+  },
+  "previously_frozen_6_files_verified_sha256": {
+    "docs/preregistration.md": "3f98b75feacc214bd43fb4a761a02771ef1c8765696b49496143a14583a92970",
+    "src/arm0_prime_solver.py": "e8a8acb65d07f2c65f2c3cd6d16c12370e3c7cdf27aa84d01aaa2a16a09cb130",
+    "src/arm0_solver.py": "60985b4f9879dcae8a2ce80175d1a28305a95d6ed1328fef5ccbf7906db2c019",
+    "src/claim_ledger.py": "e4d5c09e3ff40d054c09b5ac8a4038724bfcd4b156f7c1da9430a09a11c70d4f",
+    "src/verifier_fractions.py": "ee83a1945dd079f29ef5e22b8329d3bea12c27ef1c19271c96fb2854da6b6433",
+    "src/verifier_mpmath.py": "92337ab2c54584f322adb74acbd11b0282c1f2c91686fe804b8c785783cd2767"
+  },
+  "ledger_path": "logs/arm1_claims_chain.jsonl",
+  "ledger_sha256": "1854e35906160576e6a0a06f7a2a7048435eb6b0ea088a52e63f1c35a496e6fb",
+  "ledger_entries": 802,
+  "ledger_integrity_ok": true
+}

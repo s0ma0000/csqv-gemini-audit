@@ -1,0 +1,13 @@
+# External raw/interim data and coordinate files are never committed
+data/
+*.pck
+*.zip
+*.tar.gz
+
+# Python / uv / OS artifacts
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store

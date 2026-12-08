@@ -1,0 +1,22 @@
+{
+  "record_type": "EXTERNAL_REFERENCE_PROVENANCE",
+  "dataset_name": "Audrey Hillenbrand Circles-in-a-Square RESULTS.csv (2026-12-01 release)",
+  "repository_url": "https://github.com/Audrey-makes/Circles-in-a-Square",
+  "source_raw_url_fetched": "https://raw.githubusercontent.com/Audrey-makes/Circles-in-a-Square/main/data/RESULTS.csv",
+  "pinned_main_head_commit": "a22cbc4899bcd156b22d88b7274868be3963a08a",
+  "pinned_main_head_commit_date_utc": "2026-12-01T14:15:26Z",
+  "pinned_main_head_message": "Remove public provenance table and related commentary",
+  "pinned_file_last_modified_commit": "81b80a11fa14f7d79f42d6b933c5b018fcfdec1b",
+  "pinned_file_last_modified_date_utc": "2026-12-01T13:41:08Z",
+  "pinned_file_last_modified_message": "Publish 5029 verified packings and December research update",
+  "pinned_raw_url_verified": "https://raw.githubusercontent.com/Audrey-makes/Circles-in-a-Square/81b80a11fa14f7d79f42d6b933c5b018fcfdec1b/data/RESULTS.csv",
+  "fetched_at_jst": "2026-12-05T19:42:24+09:00",
+  "fetched_at_utc": "2026-12-05T10:42:24Z",
+  "local_rel_path_gitignored": "data/interim/hillenbrand_results_2026-12-01.csv",
+  "file_size_bytes": 2293727,
+  "line_count_including_header": 5030,
+  "data_row_count": 5029,
+  "n_range": "111..10002",
+  "sha256": "f798f88131fb7fe586d485c64cfd63a9e822b4939cdf4fc7581e3466b95a09f5",
+  "verified_identical_to_both_pinned_commits": true
+}

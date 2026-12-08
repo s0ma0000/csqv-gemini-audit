@@ -1,0 +1,230 @@
+{
+  "gate": "G2",
+  "arm": "Arm0_only",
+  "timestamp_utc": "2026-12-04T17:34:10.020553+00:00",
+  "time_budget_per_row_sec": 1800.0,
+  "elapsed_total_sec": 6.4433,
+  "targets": [
+    501,
+    546,
+    603
+  ],
+  "tier1_and_3n_achieved_count": 3,
+  "tier2_12d_achieved_count": 3,
+  "g2_prereg_decision": "KEEP_TIER1_AND_TIER2",
+  "rows": [
+    {
+      "n": 501,
+      "parent_n": 500,
+      "parent_reference_id": "[24]",
+      "record_reference_id": "[22]",
+      "record_sum_n": "11.907847080781",
+      "parent_sum_n_minus_1": "11.908055961830",
+      "achieved_tier1_and_3n": true,
+      "achieved_tier2_12d": true,
+      "stop_reason": "achieved_tier1_and_3n",
+      "elapsed_sec": 1.3327,
+      "iterations_tried": 1,
+      "total_valid_voids_found": 1002,
+      "touched_objects": [
+        "circle_442",
+        "circle_490",
+        "wall_top"
+      ],
+      "max_parent_shift": 7.759973219556571e-13,
+      "polish_max_residual_mp": 4.0188620294728724e-60,
+      "impl_agree_50d": true,
+      "impl_agree_12d": true,
+      "artifact_a_50d_metrics": {
+        "pass_tier1_shrink_1e12": true,
+        "pass_unshrunk_zero_tol": false,
+        "contacts_lt_3e12": 1503,
+        "required_3n": 1503,
+        "meets_3n_contacts": true,
+        "max_wall_viol_unshrunk": 0.0,
+        "max_pair_viol_unshrunk": 1.7e-50,
+        "max_wall_viol_shrunk": -6.536348820611492e-15,
+        "max_pair_viol_shrunk": -3.08252465897675e-14,
+        "sum_r_unshrunk_40d": "11.9145923107755593837639579969021636676734",
+        "sum_r_shrunk_40d": "11.9145923107636447914531824375183997096765",
+        "delta_vs_parent_unshrunk": "0.006536348945559",
+        "delta_vs_parent_shrunk": "0.006536348933645",
+        "delta_vs_record_shrunk": "0.006745229982645",
+        "local_file_sha256": "3018aa6dcef3b41a1df42e5ca1776cdc41cef03572917f2a2acec165e5bd6f96"
+      },
+      "artifact_b_12d_metrics": {
+        "pass_tier1_shrink_1e12": false,
+        "pass_tier2_empirical": true,
+        "contacts_lt_3e12": 1503,
+        "required_3n": 1503,
+        "meets_3n_contacts": true,
+        "max_wall_viol_unshrunk": 0.0,
+        "max_pair_viol_unshrunk": 1.635480067169755e-12,
+        "sum_r_12d": "11.914592310784",
+        "delta_12d_vs_record": "0.006745230003",
+        "local_file_sha256": "803cf37a202404c462918da4a15f79432f0bbf0f567f1bbce72819589ee3400c"
+      },
+      "attempt_logs": [
+        {
+          "iter": 1,
+          "void_r_init": 0.006536348820856924,
+          "touched": [
+            "circle_442",
+            "circle_490",
+            "wall_top"
+          ],
+          "polish_status": "converged",
+          "polish_max_res": 4.0188620294728724e-60,
+          "impl_agree_50d": true,
+          "tier1_pass": true,
+          "contacts_50d": 1503,
+          "meets_3n_50d": true,
+          "tier2_12d_pass": true,
+          "max_parent_shift": 7.759973219556571e-13
+        }
+      ]
+    },
+    {
+      "n": 546,
+      "parent_n": 545,
+      "parent_reference_id": "[24]",
+      "record_reference_id": "[22]",
+      "record_sum_n": "12.434366647457",
+      "parent_sum_n_minus_1": "12.437280239216",
+      "achieved_tier1_and_3n": true,
+      "achieved_tier2_12d": true,
+      "stop_reason": "achieved_tier1_and_3n",
+      "elapsed_sec": 0.723,
+      "iterations_tried": 1,
+      "total_valid_voids_found": 1092,
+      "touched_objects": [
+        "circle_507",
+        "circle_537",
+        "wall_top"
+      ],
+      "max_parent_shift": 5.042632977847461e-13,
+      "polish_max_residual_mp": 3.353754482488562e-61,
+      "impl_agree_50d": true,
+      "impl_agree_12d": true,
+      "artifact_a_50d_metrics": {
+        "pass_tier1_shrink_1e12": true,
+        "pass_unshrunk_zero_tol": false,
+        "contacts_lt_3e12": 1638,
+        "required_3n": 1638,
+        "meets_3n_contacts": true,
+        "max_wall_viol_unshrunk": 0.0,
+        "max_pair_viol_unshrunk": 1.7e-50,
+        "max_wall_viol_shrunk": -6.3437759152380315e-15,
+        "max_pair_viol_shrunk": -2.9897655017111785e-14,
+        "sum_r_unshrunk_40d": "12.4436240151317308947458837704518836868922",
+        "sum_r_shrunk_40d": "12.4436240151192872707307520395571378031218",
+        "delta_vs_parent_unshrunk": "0.006343775915731",
+        "delta_vs_parent_shrunk": "0.006343775903287",
+        "delta_vs_record_shrunk": "0.009257367662287",
+        "local_file_sha256": "a92b174006fa3acabefa91e136484e5b21f14b6a27c31f49f3c661b800958355"
+      },
+      "artifact_b_12d_metrics": {
+        "pass_tier1_shrink_1e12": false,
+        "pass_tier2_empirical": true,
+        "contacts_lt_3e12": 1638,
+        "required_3n": 1638,
+        "meets_3n_contacts": true,
+        "max_wall_viol_unshrunk": 0.0,
+        "max_pair_viol_unshrunk": 1.8216530783521395e-12,
+        "sum_r_12d": "12.443624015124",
+        "delta_12d_vs_record": "0.009257367667",
+        "local_file_sha256": "ed24ee783e13b12989c1ced8bd663da36d1e8e98f431b0dc258687122fbd10b2"
+      },
+      "attempt_logs": [
+        {
+          "iter": 1,
+          "void_r_init": 0.006343775915400486,
+          "touched": [
+            "circle_507",
+            "circle_537",
+            "wall_top"
+          ],
+          "polish_status": "converged",
+          "polish_max_res": 3.353754482488562e-61,
+          "impl_agree_50d": true,
+          "tier1_pass": true,
+          "contacts_50d": 1638,
+          "meets_3n_50d": true,
+          "tier2_12d_pass": true,
+          "max_parent_shift": 5.042632977847461e-13
+        }
+      ]
+    },
+    {
+      "n": 603,
+      "parent_n": 602,
+      "parent_reference_id": "[24]",
+      "record_reference_id": "[22]",
+      "record_sum_n": "13.071242851035",
+      "parent_sum_n_minus_1": "13.073393893836",
+      "achieved_tier1_and_3n": true,
+      "achieved_tier2_12d": true,
+      "stop_reason": "achieved_tier1_and_3n",
+      "elapsed_sec": 1.1472,
+      "iterations_tried": 1,
+      "total_valid_voids_found": 1206,
+      "touched_objects": [
+        "circle_558",
+        "circle_575",
+        "wall_left"
+      ],
+      "max_parent_shift": 4.997148528307349e-13,
+      "polish_max_residual_mp": 1.0840987626566859e-61,
+      "impl_agree_50d": true,
+      "impl_agree_12d": true,
+      "artifact_a_50d_metrics": {
+        "pass_tier1_shrink_1e12": true,
+        "pass_unshrunk_zero_tol": false,
+        "contacts_lt_3e12": 1809,
+        "required_3n": 1809,
+        "meets_3n_contacts": true,
+        "max_wall_viol_unshrunk": 0.0,
+        "max_pair_viol_unshrunk": 1.7e-50,
+        "max_wall_viol_shrunk": -5.8077191024770286e-15,
+        "max_pair_viol_shrunk": -2.825513484506452e-14,
+        "sum_r_unshrunk_40d": "13.0792016129475458169057830213718919653722",
+        "sum_r_shrunk_40d": "13.0792016129344666152928354755549861823508",
+        "delta_vs_parent_unshrunk": "0.005807719111546",
+        "delta_vs_parent_shrunk": "0.005807719098467",
+        "delta_vs_record_shrunk": "0.007958761899467",
+        "local_file_sha256": "a8a38962c844b204e6e46a692ad064267ec778f5e1cce41c1461f49ead90aff4"
+      },
+      "artifact_b_12d_metrics": {
+        "pass_tier1_shrink_1e12": false,
+        "pass_tier2_empirical": true,
+        "contacts_lt_3e12": 1809,
+        "required_3n": 1809,
+        "meets_3n_contacts": true,
+        "max_wall_viol_unshrunk": 0.0,
+        "max_pair_viol_unshrunk": 1.8519636430590627e-12,
+        "sum_r_12d": "13.079201612938",
+        "delta_12d_vs_record": "0.007958761903",
+        "local_file_sha256": "2db317cb3d9f5a1608455bc313418f3acc9048d39a5c57f3100b708000341c63"
+      },
+      "attempt_logs": [
+        {
+          "iter": 1,
+          "void_r_init": 0.005807719102338686,
+          "touched": [
+            "circle_558",
+            "circle_575",
+            "wall_left"
+          ],
+          "polish_status": "converged",
+          "polish_max_res": 1.0840987626566859e-61,
+          "impl_agree_50d": true,
+          "tier1_pass": true,
+          "contacts_50d": 1809,
+          "meets_3n_50d": true,
+          "tier2_12d_pass": true,
+          "max_parent_shift": 4.997148528307349e-13
+        }
+      ]
+    }
+  ]
+}

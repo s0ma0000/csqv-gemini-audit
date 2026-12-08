@@ -1,0 +1,40 @@
+{
+  "timestamp_utc": "2026-12-04T17:23:26.301455+00:00",
+  "gate": "PRE_G2_CROSSCHECK_200",
+  "seed": 20261205,
+  "elapsed_sec": 80.323,
+  "sample_size": 200,
+  "strata": {
+    "1..100": {
+      "pool_size": 100,
+      "sampled": 25
+    },
+    "101..500": {
+      "pool_size": 400,
+      "sampled": 35
+    },
+    "501..1000": {
+      "pool_size": 500,
+      "sampled": 45
+    },
+    "1001..2500": {
+      "pool_size": 1500,
+      "sampled": 45
+    },
+    "2501..10000": {
+      "pool_size": 2612,
+      "sampled": 50
+    }
+  },
+  "sampled_ns_min": 2,
+  "sampled_ns_max": 9409,
+  "fractions_tier1_pass_count": 3,
+  "fractions_tier2_pass_count": 200,
+  "tier1_match_count": 200,
+  "tier2_match_count": 200,
+  "contacts_match_count": 200,
+  "all_200_matched": true,
+  "tier1_mismatches": [],
+  "tier2_mismatches": [],
+  "contacts_mismatches": []
+}

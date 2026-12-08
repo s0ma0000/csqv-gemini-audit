@@ -1,0 +1,34 @@
+{
+  "docs/preregistration.md": {
+    "sha256": "b3dd8ac60b92163a285773112931525be2dd9f3e028da0924fd9669472b895e7",
+    "bytes": 8175
+  },
+  "src/verifier_fractions.py": {
+    "sha256": "ee83a1945dd079f29ef5e22b8329d3bea12c27ef1c19271c96fb2854da6b6433",
+    "bytes": 13261
+  },
+  "src/verifier_mpmath.py": {
+    "sha256": "92337ab2c54584f322adb74acbd11b0282c1f2c91686fe804b8c785783cd2767",
+    "bytes": 10671
+  },
+  "tests/test_verifiers.py": {
+    "sha256": "4038ca71445006f0ac0333fb4f2114d0037fa89d6996e7be851c0886b236bb29",
+    "bytes": 10613
+  },
+  "src/g1_calibrate.py": {
+    "sha256": "afe623830a42db8a706f1d192e7045e92f84fb13cbbb8d743a79a593a4b56d72",
+    "bytes": 19597
+  },
+  "outputs/g1_calibration.csv": {
+    "sha256": "b7a8df49a5b828250d519bdc528d952c3a9a9b74907e84dd9149888bbb99f2fc",
+    "bytes": 6243
+  },
+  "outputs/g1_wall_distribution.csv": {
+    "sha256": "6c87636ce6578352079de87f0d8a7c57ece749c78071a89630378336ffa1f487",
+    "bytes": 84
+  },
+  "outputs/g1_summary.json": {
+    "sha256": "a6fec052a151795c50083dd6d3f41d0b06989a98a6b44305a40ce10266ea4124",
+    "bytes": 1865
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "data/raw/csqv.html": {
+    "sha256": "452231d52457b71c92947b895afe4bf0a130ea1ecc65fa483e6d42fe0779d783",
+    "bytes": 1282851
+  },
+  "data/raw/sumradii.txt": {
+    "sha256": "7630074df7b42e0e1790e3ebc5a5263c19f706b9830d351639a1bd1ecec1a975",
+    "bytes": 105914
+  },
+  "data/raw/csqv_coords.tar.gz": {
+    "sha256": "0686000866646ada59318525fd2335020043493d7337e86f61010c9e516f6154",
+    "bytes": 283261291
+  },
+  "data/raw/hints.html": {
+    "sha256": "3c7eb576ce43c98341c0d731c396ddb77cfab6f128da9e8cc7cd9e34ac80fd9d",
+    "bytes": 5030
+  },
+  "data/raw/packo_root.html": {
+    "sha256": "d69db658e73df7bb60bc1fd27797fd482140be3565113ac3d002e99f3b7fec81",
+    "bytes": 19668
+  },
+  "data/raw/pending-requests.html": {
+    "sha256": "3eed91b95cf35edc474715600bdd2d949e5c9d42ada5715b31ef0b1e321375af",
+    "bytes": 16164
+  },
+  "outputs/audit_csqv_table.csv": {
+    "sha256": "fdecac748713a212f652d3fb824bea7e2ce2a1f54ac99be7c4f443022ce33586",
+    "bytes": 1046586
+  },
+  "outputs/g0_coord_audit.csv": {
+    "sha256": "a74faa4d94fac6a194c8fe3852561cef0885f769a8f082cf3050fc01ef2291c6",
+    "bytes": 1148513
+  },
+  "outputs/g0_summary.json": {
+    "sha256": "6d5626d67d498d34616b6f1cafd3086ed8c874d36b507dca40f931faba8651dc",
+    "bytes": 5785
+  }
+}

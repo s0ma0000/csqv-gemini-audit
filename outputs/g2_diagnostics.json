@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "n": 501,
+      "parent_n": 500,
+      "html_sum_parent": "11.908055961830",
+      "file_12d_exact_sum_parent": "11.908055961830",
+      "polished_50d_sum_parent": "11.90805596195494789178",
+      "inserted_r_50d": "0.00653634882061149198",
+      "polished_50d_sum_total": "11.91459231077555938376",
+      "diff_file12d_minus_html": "+0.000000000000000e+3",
+      "diff_polished_parent_minus_file12d": "+1.249478917801226e-10",
+      "diff_polished_parent_minus_html": "+1.249478917801226e-10",
+      "mutation_direction": "wall_top(+y 1e-13)",
+      "mutation_tier1_fractions": false,
+      "mutation_tier1_mpmath": false,
+      "mutation_wall_fail_count": 1
+    },
+    {
+      "n": 546,
+      "parent_n": 545,
+      "html_sum_parent": "12.437280239216",
+      "file_12d_exact_sum_parent": "12.437280239210",
+      "polished_50d_sum_parent": "12.43728023921649286313",
+      "inserted_r_50d": "0.00634377591523803162",
+      "polished_50d_sum_total": "12.44362401513173089475",
+      "diff_file12d_minus_html": "-6.000000000000000e-12",
+      "diff_polished_parent_minus_file12d": "+6.492863129369560e-12",
+      "diff_polished_parent_minus_html": "+4.928631293695597e-13",
+      "mutation_direction": "wall_top(+y 1e-13)",
+      "mutation_tier1_fractions": false,
+      "mutation_tier1_mpmath": false,
+      "mutation_wall_fail_count": 1
+    },
+    {
+      "n": 603,
+      "parent_n": 602,
+      "html_sum_parent": "13.073393893836",
+      "file_12d_exact_sum_parent": "13.073393893836",
+      "polished_50d_sum_parent": "13.07339389384506878800",
+      "inserted_r_50d": "0.00580771910247702891",
+      "polished_50d_sum_total": "13.07920161294754581691",
+      "diff_file12d_minus_html": "+0.000000000000000e+3",
+      "diff_polished_parent_minus_file12d": "+9.068787998870256e-12",
+      "diff_polished_parent_minus_html": "+9.068787998870256e-12",
+      "mutation_direction": "wall_left(-x 1e-13)",
+      "mutation_tier1_fractions": false,
+      "mutation_tier1_mpmath": false,
+      "mutation_wall_fail_count": 1
+    }
+  ]
+}

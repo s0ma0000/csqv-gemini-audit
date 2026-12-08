@@ -1,0 +1,58 @@
+{
+  "gate": "STEP2_G2_EXPORT_A_PRIME",
+  "timestamp_utc": "2026-12-05T04:32:41.074438+00:00",
+  "verification_status": "自己検証のみ（最終責任者の独立検証待ち）",
+  "rows": [
+    {
+      "n": 501,
+      "source_a_path": "data/interim/g2_candidates/csqv501_arm0_50d.txt",
+      "source_a_sha256": "3018aa6dcef3b41a1df42e5ca1776cdc41cef03572917f2a2acec165e5bd6f96",
+      "output_a_prime_path": "data/interim/g2_candidates/csqv501_arm0_a_prime_50d.txt",
+      "output_a_prime_sha256": "cfb9b08ddc89708a647404d8d27b1e4fef138da9b60524e07d89f9dfe97c674b",
+      "pass_unshrunk_zero_tol_fractions": true,
+      "pass_unshrunk_zero_tol_mpmath": true,
+      "impl_agree": true,
+      "contacts_lt_3e12": 1503,
+      "meets_3n_contacts": true,
+      "max_wall_violation_unshrunk": -6.536348820611492e-15,
+      "max_pair_violation_unshrunk": -3.08252465897675e-14,
+      "sum_shrunk_40d": "11.9145923107636447914531824375183997096765",
+      "record_sum_html": "11.907847080781",
+      "beats_record": true
+    },
+    {
+      "n": 546,
+      "source_a_path": "data/interim/g2_candidates/csqv546_arm0_50d.txt",
+      "source_a_sha256": "a92b174006fa3acabefa91e136484e5b21f14b6a27c31f49f3c661b800958355",
+      "output_a_prime_path": "data/interim/g2_candidates/csqv546_arm0_a_prime_50d.txt",
+      "output_a_prime_sha256": "92169ef65a1c601fbf7eb94dff878885c1c950149ca924d3969438deeb3ac07b",
+      "pass_unshrunk_zero_tol_fractions": true,
+      "pass_unshrunk_zero_tol_mpmath": true,
+      "impl_agree": true,
+      "contacts_lt_3e12": 1638,
+      "meets_3n_contacts": true,
+      "max_wall_violation_unshrunk": -6.3437759152380315e-15,
+      "max_pair_violation_unshrunk": -2.9897655017111785e-14,
+      "sum_shrunk_40d": "12.4436240151192872707307520395571378031218",
+      "record_sum_html": "12.434366647457",
+      "beats_record": true
+    },
+    {
+      "n": 603,
+      "source_a_path": "data/interim/g2_candidates/csqv603_arm0_50d.txt",
+      "source_a_sha256": "a8a38962c844b204e6e46a692ad064267ec778f5e1cce41c1461f49ead90aff4",
+      "output_a_prime_path": "data/interim/g2_candidates/csqv603_arm0_a_prime_50d.txt",
+      "output_a_prime_sha256": "99e5476af6b0621ef29e1aeb70cfe539acc8aea3c7fd9033e292d73365c31a68",
+      "pass_unshrunk_zero_tol_fractions": true,
+      "pass_unshrunk_zero_tol_mpmath": true,
+      "impl_agree": true,
+      "contacts_lt_3e12": 1809,
+      "meets_3n_contacts": true,
+      "max_wall_violation_unshrunk": -5.8077191024770286e-15,
+      "max_pair_violation_unshrunk": -2.825513484506452e-14,
+      "sum_shrunk_40d": "13.0792016129344666152928354755549861823508",
+      "record_sum_html": "13.071242851035",
+      "beats_record": true
+    }
+  ]
+}
