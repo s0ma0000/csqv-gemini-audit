@@ -123,7 +123,7 @@ def _draw_ghost_square(ax: Any) -> None:
 
 
 def _build_3step_timeline(raw_frames: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """3 コマ横並びの 15 コマ時系列（合計 8.49 秒、最後 3.00 秒停止）を返す。"""
+    """3 コマ横並びの 15 コマ時系列（合計 8.45 秒、最後 3.00 秒停止）を返す。"""
     st1 = raw_frames[0]
     st2_final = raw_frames[3]
     st3_verified = raw_frames[-1]

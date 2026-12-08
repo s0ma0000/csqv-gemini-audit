@@ -20,6 +20,19 @@
       "#7 監督側（助言した Claude と渡した人間）: 事前登録定義では正しい成功数 8（N=671 を含む）を誤りと判断し事後に定義を書き換えさせた"
     ]
   },
+  "seed_selection": {
+    "rule": "max_final_sum_among_verified_candidates (tie-break: earlier candidate)",
+    "candidates": [
+      20261205,
+      20261206,
+      20261207,
+      42,
+      77
+    ],
+    "previous_seed": 20261205,
+    "selected_seed": 42,
+    "reason": "feasibility gate (overlap <= 1e-9) rejects 20261205-20261207"
+  },
   "fig1_toy_demo": {
     "toy_n_start": 16,
     "toy_n_end": 17,

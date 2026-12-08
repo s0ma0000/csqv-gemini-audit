@@ -191,6 +191,11 @@ def build_synthetic_toy_trajectory() -> tuple[list[dict[str, Any]], dict[str, An
         )
 
     best_final: dict[str, Any] | None = None
+    # seed 選択規則: 各 seed で途中経過の実行可能性検査（重なり ≤ 1e-9・はみ出し ≤ 1e-9）を
+    # 通る配置だけを採用し、50 桁研磨と 2 実装厳密検証（重なり 0・接触 ≥ 51）を通過した候補の
+    # うち、最終の半径和が最大の seed を選ぶ（同値時は先の候補を維持）。
+    # 以前は 20261205 だったが、検査を入れると 20261205〜20261207 は途中で検査を通らず
+    # 最終検証に至らないため、通過した 42（2.099310）と 77（2.092351）のうち最大の 42 が選ばれる。
     for seed_cand in (20261205, 20261206, 20261207, 42, 77):
         rng = np.random.default_rng(seed_cand)
         tx = xs17 + rng.normal(0.0, 0.010, size=17)
@@ -1166,7 +1171,7 @@ def generate_fig3_win_and_refutation() -> dict[str, Any]:
 
 
 def generate_fig4_audit_workflow_and_errors() -> dict[str, Any]:
-    """図 ④: 「AI の結果をどう疑ったか」手続きパイプライン＆誤り記録全 7 件（related_work.md 第 3.3 節準拠）。"""
+    """図 ④: 「AI の結果をどう疑ったか」手続きパイプライン＆誤り記録全 8 件（related_work.md 第 3.3 節準拠）。"""
     fig, ax = plt.subplots(figsize=(15.6, 9.2), dpi=220)
     fig.patch.set_facecolor("white")
     ax.set_facecolor("white")
@@ -1513,6 +1518,13 @@ def main() -> None:
             "supervisor_1_item": [
                 "#7 監督側（助言した Claude と渡した人間）: 事前登録定義では正しい成功数 8（N=671 を含む）を誤りと判断し事後に定義を書き換えさせた",
             ],
+        },
+        "seed_selection": {
+            "rule": "max_final_sum_among_verified_candidates (tie-break: earlier candidate)",
+            "candidates": [20261205, 20261206, 20261207, 42, 77],
+            "previous_seed": 20261205,
+            "selected_seed": int(m1["verified"]["seed"]),
+            "reason": "feasibility gate (overlap <= 1e-9) rejects 20261205-20261207",
         },
         "fig1_toy_demo": m1,
         "fig2_submitted_26rows": m2,
